@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "C:\\Users\\Хмарка\\.gradle\\daemon\\8.13\\com.pichu.app-mergeDebugResources-30:\\layout\\activity_home.xml",
+        "source": "C:\\Users\\Хмарка\\.gradle\\daemon\\8.13\\com.pichu.app-main-33:\\layout\\activity_home.xml"
+    },
+    {
+        "merged": "com.pichu.app-mergeDebugResources-30:/layout/activity_home.xml",
+        "source": "com.pichu.app-main-33:/layout/activity_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\Хмарка\\.gradle\\daemon\\8.13\\com.pichu.app-mergeDebugResources-30:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Хмарка\\.gradle\\daemon\\8.13\\com.pichu.app-main-33:\\layout\\activity_main.xml"
+    }
+]
